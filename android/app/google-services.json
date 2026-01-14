@@ -1,0 +1,124 @@
+{
+  "project_info": {
+    "project_number": "253123708103",
+    "project_id": "thezippercare",
+    "storage_bucket": "thezippercare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253123708103:android:82e532d8f5a299916f6ae2",
+        "android_client_info": {
+          "package_name": "com.mycompany.handizip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW_LyB8fHkZcnCjr7zAHi0SmV92wt1CEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253123708103:android:82720206aeb270c96f6ae2",
+        "android_client_info": {
+          "package_name": "com.mycompany.handzippercare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW_LyB8fHkZcnCjr7zAHi0SmV92wt1CEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253123708103:android:04ff506392e637286f6ae2",
+        "android_client_info": {
+          "package_name": "com.mycompany.homearand"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW_LyB8fHkZcnCjr7zAHi0SmV92wt1CEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253123708103:android:2793422eaff6449f6f6ae2",
+        "android_client_info": {
+          "package_name": "com.mycompany.zippercare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW_LyB8fHkZcnCjr7zAHi0SmV92wt1CEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253123708103:android:6ed9d98fdff688176f6ae2",
+        "android_client_info": {
+          "package_name": "com.mycompany.zippertransit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW_LyB8fHkZcnCjr7zAHi0SmV92wt1CEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253123708103:android:cb0286b4f620b8846f6ae2",
+        "android_client_info": {
+          "package_name": "com.mycompany.zippertranst"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW_LyB8fHkZcnCjr7zAHi0SmV92wt1CEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
